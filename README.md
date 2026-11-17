@@ -99,12 +99,12 @@ The status line is set in [Fusion Pixel Font](https://github.com/TakWolf/fusion-
 by [TakWolf](https://takwolf.com), under the SIL Open Font License 1.1. The mod
 carries a 717 glyph subset of it, covering the Latin, Greek and Cyrillic
 alphabets, which is published on its own at
-[akilluminati47/fusion-pixel-font](https://github.com/akilluminati47/fusion-pixel-font/releases/tag/vsh-subset-2026.09.01)
+[akilluminati47/fusion-pixel-font](https://gitlab.com/akilluminati247/fusion-pixel-font/-/releases/vsh-subset-2026.09.01)
 along with the script that cuts it.
 
 ## Credits
 
-By [akilluminati47](https://akilluminati47.github.io/akilluminati47/), written
+By [akilluminati47](https://akilluminati47-profile.pages.dev/), written
 with the AI pair-programmers Claude and Big-Pickle (opencode), on the algorithm
 and font references above.
 
