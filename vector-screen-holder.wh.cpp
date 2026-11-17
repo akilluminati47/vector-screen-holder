@@ -64,7 +64,7 @@ nothing. Start the Screen Holder, put it on whichever display you can spare,
 and go to lunch. The work keeps running, the screen stays awake, and you can
 still see progress at a glance from across the room.
 
-![The overlay running on a portrait monitor while a note is typed in Notepad](https://raw.githubusercontent.com/akilluminati47/vector-screen-holder/main/assets/typing.gif)
+![The overlay running on a portrait monitor while a note is typed in Notepad](https://gitlab.com/akilluminati247/vector-screen-holder/-/raw/main/assets/typing.gif)
 
 Above: a note being written on the side monitor while the art keeps running
 underneath it. The overlay is below the window, not over it.
@@ -80,7 +80,7 @@ underneath it. The overlay is below the window, not over it.
 | **Space** | Step to the next palette |
 | **Ctrl+Alt+H** | Toggle the overlay on and off (configurable below) |
 
-![The readout naming the style, the wheel value, the amount notch and the palette](https://raw.githubusercontent.com/akilluminati47/vector-screen-holder/main/assets/readout.gif)
+![The readout naming the style, the wheel value, the amount notch and the palette](https://gitlab.com/akilluminati247/vector-screen-holder/-/raw/main/assets/readout.gif)
 
 Above: the mouse wheel taking vigor from 0 to 100 across a single growth cycle.
 
@@ -101,7 +101,7 @@ your own system interface font, size matched so the line still reads as a
 single typeface. Either way the size is worked out by measuring against your
 display before anything is drawn, so the line never wraps and never runs past
 the edge. The font is published on its own as
-[a TrueType release](https://github.com/akilluminati47/fusion-pixel-font/releases/tag/vsh-subset-2026.09.01)
+[a TrueType release](https://gitlab.com/akilluminati247/fusion-pixel-font/-/releases/vsh-subset-2026.09.01)
 if you want it elsewhere.
 
 Every control except the hotkey needs the overlay focused. Click it once and it
@@ -211,7 +211,7 @@ one: turning turbulence or vigor up draws the piece as much as five times
 faster on its way to the same kind of result. Harmonograph's tempo is only
 speed, and contours is paced by the clock alone.
 
-![The four styles: flow field, contours, differential growth, harmonograph](https://raw.githubusercontent.com/akilluminati47/vector-screen-holder/main/assets/styles.png)
+![The four styles: flow field, contours, differential growth, harmonograph](https://gitlab.com/akilluminati247/vector-screen-holder/-/raw/main/assets/styles.png)
 
 Left to right: flow field, contours, differential growth, harmonograph.
 
@@ -287,12 +287,12 @@ in the artwork, which single display users do not get.
 ## Source and credits
 
 The mod lives at
-[github.com/akilluminati47/vector-screen-holder](https://github.com/akilluminati47/vector-screen-holder),
+[gitlab.com/akilluminati247/vector-screen-holder](https://gitlab.com/akilluminati247/vector-screen-holder),
 along with the browser prototype the four algorithms were developed in before
 the Direct2D port. There is a short showcase of all four styles at
 [vector.akilluminati47.pages.dev](https://vector.akilluminati47.pages.dev/).
 
-Originally created by [**akilluminati47**](https://akilluminati47.github.io/akilluminati47/),
+Originally created by [**akilluminati47**](https://akilluminati47-profile.pages.dev/),
 developed with the help of the AI pair-programmers Claude and Big-Pickle
 (opencode).
 
@@ -311,7 +311,7 @@ The readout is set in [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixe
 by [TakWolf](https://takwolf.com), used under the SIL Open Font License 1.1.
 The 717 glyph subset the mod carries, and the script that cuts it, are
 published at
-[akilluminati47/fusion-pixel-font](https://github.com/akilluminati47/fusion-pixel-font/releases/tag/vsh-subset-2026.09.01).
+[akilluminati47/fusion-pixel-font](https://gitlab.com/akilluminati247/fusion-pixel-font/-/releases/vsh-subset-2026.09.01).
 */
 // ==/WindhawkModReadme==
 
